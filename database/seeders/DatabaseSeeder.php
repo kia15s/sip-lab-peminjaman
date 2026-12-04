@@ -1,0 +1,257 @@
+<?php
+
+namespace Database\Seeders;
+
+// use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+use App\Models\Aset;
+
+class DatabaseSeeder extends Seeder
+{
+    /**
+     * Seed the application's database.
+     */
+    public function run(): void
+    {
+        // Data real lengkap dari dokumen Inventaris Lab Komputer Dasar & Multimedia
+        $dataRealLab = [
+            // --- BARANG IT & JARINGAN ---
+            [
+                'nama_perangkat'  => 'PC Multimedia Rakitan',
+                'kode_aset'       => 'LAB-IT-PC-01',
+                'kategori'        => 'Laptop & PC',
+                'spesifikasi'     => 'Merk: Rakitan | Warna: Hitam | Total Unit: 30 Set',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 3,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'PC Intel NUC',
+                'kode_aset'       => 'LAB-IT-NUC-01',
+                'kategori'        => 'Laptop & PC',
+                'spesifikasi'     => 'Merk: Intel | Warna: Hitam | Total Unit: 25 Set[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 3,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'UPS ICA 6000VA',
+                'kode_aset'       => 'LAB-NET-UPS-01',
+                'kategori'        => 'Jaringan & Server',
+                'spesifikasi'     => 'Merk: ICA | Kapasitas: 6000VA | Warna: Hitam | Total: 2 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 5,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'UPS ICA 10000VA',
+                'kode_aset'       => 'LAB-NET-UPS-02',
+                'kategori'        => 'Jaringan & Server',
+                'spesifikasi'     => 'Merk: ICA | Kapasitas: 10000VA | Warna: Hitam | Total: 2 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 5,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Switch Hub Gigabit 16 Port',
+                'kode_aset'       => 'LAB-NET-SW-01',
+                'kategori'        => 'Jaringan & Server',
+                'spesifikasi'     => 'Merk: D-Link | 16 Port Gigabit | Warna: Hitam | Total: 4 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 5,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Router MikroTik',
+                'kode_aset'       => 'LAB-NET-RT-01',
+                'kategori'        => 'Jaringan & Server',
+                'spesifikasi'     => 'Merk: MikroTik | Warna: Hitam | Total: 1 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 4,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Panel Box Besi Kecil',
+                'kode_aset'       => 'LAB-NET-BOX-01',
+                'kategori'        => 'Jaringan & Server',
+                'spesifikasi'     => 'Merk: Clipton | Warna: Abu-abu | Total: 1 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 2,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Panel Box Besi Sedang',
+                'kode_aset'       => 'LAB-NET-BOX-02',
+                'kategori'        => 'Jaringan & Server',
+                'spesifikasi'     => 'Merk: Clipton | Warna: Abu-abu | Total: 1 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 2,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Panel Box Besi Besar',
+                'kode_aset'       => 'LAB-NET-BOX-03',
+                'kategori'        => 'Jaringan & Server',
+                'spesifikasi'     => 'Merk: Clipton | Warna: Abu-abu | Total: 1 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 2,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Headset Aula',
+                'kode_aset'       => 'LAB-ACC-HS-01',
+                'kategori'        => 'Multimedia & Display',
+                'spesifikasi'     => 'Merk: Aula | Warna: Hitam | Jumlah: 24 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 2,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+
+            // --- BARANG NON IT / FASILITAS LAB ---
+            [
+                'nama_perangkat'  => 'AC Split Panasonic 2 PK',
+                'kode_aset'       => 'LAB-FAC-AC-01',
+                'kategori'        => 'Fasilitas Lab',
+                'spesifikasi'     => 'Merk: Panasonic | Kapasitas: 2 PK | Total: 2 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Kursi Office Chair Premium Series',
+                'kode_aset'       => 'LAB-FAC-KRS-01',
+                'kategori'        => 'Meubeler',
+                'spesifikasi'     => 'Premium Series | Warna: Hitam | Total: 78 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Meja Set Komputer Custom Mebel',
+                'kode_aset'       => 'LAB-FAC-MJA-01',
+                'kategori'        => 'Meubeler',
+                'spesifikasi'     => 'Custom Mebel | Warna: Putih Abu | Total: 23 Set[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Meja Kecil',
+                'kode_aset'       => 'LAB-FAC-MJA-02',
+                'kategori'        => 'Meubeler',
+                'spesifikasi'     => 'Warna: Putih Abu | Total: 2 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Meja Set Komputer Cokelat',
+                'kode_aset'       => 'LAB-FAC-MJA-03',
+                'kategori'        => 'Meubeler',
+                'spesifikasi'     => 'Warna: Cokelat | Total: 2 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Meja Kecil Podium',
+                'kode_aset'       => 'LAB-FAC-MJA-04',
+                'kategori'        => 'Meubeler',
+                'spesifikasi'     => 'Warna: Putih | Total: 2 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Lemari Kayu',
+                'kode_aset'       => 'LAB-FAC-LMR-01',
+                'kategori'        => 'Meubeler',
+                'spesifikasi'     => 'Warna: Coklat | Total: 1 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Meja Rapat Besar',
+                'kode_aset'       => 'LAB-FAC-MJA-05',
+                'kategori'        => 'Meubeler',
+                'spesifikasi'     => 'Merk: Informa | Warna: Putih | Total: 1 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Whiteboard',
+                'kode_aset'       => 'LAB-FAC-WBD-01',
+                'kategori'        => 'Perlengkapan Kantor',
+                'spesifikasi'     => 'Warna: Putih | Total: 2 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Meja Besar Coklat',
+                'kode_aset'       => 'LAB-FAC-MJA-06',
+                'kategori'        => 'Meubeler',
+                'spesifikasi'     => 'Warna: Coklat | Total: 1 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Meja Kayu Laboran',
+                'kode_aset'       => 'LAB-FAC-MJA-07',
+                'kategori'        => 'Meubeler',
+                'spesifikasi'     => 'Warna: Coklat | Total: 2 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Meja Kayu Kecil',
+                'kode_aset'       => 'LAB-FAC-MJA-08',
+                'kategori'        => 'Meubeler',
+                'spesifikasi'     => 'Warna: Coklat | Total: 1 PCS[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+            [
+                'nama_perangkat'  => 'Dispenser Miyako & Galon',
+                'kode_aset'       => 'LAB-FAC-DSP-01',
+                'kategori'        => 'Fasilitas Lab',
+                'spesifikasi'     => 'Merk: Miyako & Galon Aura | Warna: Putih/Biru[cite: 5]',
+                'lokasi'          => 'Lab Komputer Dasar dan Multimedia',
+                'durasi_maksimal' => 1,
+                'kondisi'         => 'Baik',
+                'status'          => 'Tersedia',
+            ],
+        ];
+
+        foreach ($dataRealLab as $item) {
+            Aset::create($item);
+        }
+    }
+}
